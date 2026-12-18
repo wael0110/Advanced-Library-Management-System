@@ -1,0 +1,1 @@
+SELECT * FROM SYSTEM.UserCreationLog ORDER BY LogID;
